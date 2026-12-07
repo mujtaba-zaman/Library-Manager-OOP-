@@ -1,18 +1,14 @@
-# OOP: Library Manager
+# OOP Library Manager
 
-A small library model that demonstrates object-oriented programming using two classes.
-
-## Concepts
-
-- **Class and object:** `Book` describes a book; each created book is an object.
-- **Encapsulation:** a book keeps its borrowed status and changes it through methods.
-- **Methods:** `Library` adds, lists, borrows, and returns books.
-- **Validation:** borrowing an unavailable book and returning an available book produce clear messages.
+A small browser app for managing a book collection. Add books, search by title or author, filter by availability, and borrow or return each book. It starts with 18 sample books; changes are saved in the browser on the current device.
 
 ## Run
 
-```sh
-node app.js
-```
+Open `index.html` in a browser, or open this folder in VS Code and launch it with the Live Server extension. No install or server is required.
 
-The example creates a few books and demonstrates listing, borrowing, and returning one. Try adding another book or borrowing the same book twice.
+## OOP concepts
+
+- **Classes and objects:** `Book` represents a book; `Library` manages the collection.
+- **Encapsulation:** `Book` keeps borrowing status in a private `#borrowed` field.
+- **Methods:** `borrow`, `returnToLibrary`, `addBook`, and `findBook` update and access book data.
+- **Validation:** a book cannot be borrowed twice or returned when it is already available.

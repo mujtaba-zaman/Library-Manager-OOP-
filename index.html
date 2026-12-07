@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f7fb" />
+    <title>Library Manager — OOP Project</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <a class="brand" href="#top"><span class="brand-icon">▤</span> Shelf</a>
+        <p class="side-label">LIBRARY</p>
+        <a class="side-link active" href="#collection"><span>▦</span> My collection <b id="total-count">18</b></a>
+        <div class="side-stats"><div><span class="stat-dot green"></span><span>Available</span><b id="available-count">18</b></div><div><span class="stat-dot amber"></span><span>Borrowed</span><b id="borrowed-count">0</b></div></div>
+        <div class="side-footer">Library Manager<br /><span>OOP practice project</span></div>
+      </aside>
+      <main id="top" class="main">
+        <header class="topbar"><span>My library <i>/</i> Collection</span><span class="user-badge">L</span></header>
+        <section class="heading" id="collection"><div><h1>My collection</h1><p>Manage books in your library.</p></div><a class="add-top" href="#add-book">＋ Add a book</a></section>
+        <section class="collection-panel">
+          <div class="tools"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search title or author" /></label>
+            <div class="tabs" id="filter-tabs" aria-label="Filter books"><button class="active" type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="available" aria-pressed="false">Available</button><button type="button" data-filter="borrowed" aria-pressed="false">Borrowed</button></div></div>
+          <div class="list-heading"><h2>Books <span id="result-count">18 books</span></h2><span>Title A–Z</span></div>
+          <section id="book-list" class="book-grid" aria-live="polite"></section>
+          <div class="empty" id="empty-state" hidden><h3>No books found</h3><p>Try another search or filter.</p></div>
+        </section>
+        <section class="add-section" id="add-book"><div><span class="section-icon">＋</span><div><h2>Add a book</h2><p>Enter a title and author to add it to your collection.</p></div></div>
+          <form id="add-book-form"><label>Book title<input id="title" name="title" placeholder="e.g. The Hobbit" maxlength="80" required /></label><label>Author<input id="author" name="author" placeholder="e.g. J. R. R. Tolkien" maxlength="80" required /></label><button type="submit">Add book</button></form>
+        </section>
+        <footer class="footer">Library Manager <span>•</span> Books are saved in this browser.</footer>
+      </main>
+    </div>
+  </body>
+</html>
